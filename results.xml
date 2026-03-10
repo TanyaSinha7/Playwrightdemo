@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="3.682924">
+<testsuite name="pomtest.spec.js" timestamp="2026-03-08T01:34:43.772Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.307" errors="0">
+<testcase name="Deelet users" classname="pomtest.spec.js" time="0.307">
+</testcase>
+</testsuite>
+</testsuites>
